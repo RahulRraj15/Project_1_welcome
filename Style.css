@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Bitcount+Grid+Single:wght@100..900&family=Dancing+Script:wght@400..700&family=Homemade+Apple&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Miniver&display=swap');
+body{
+  height: 100vh;
+  font-family:Dancing Script;
+  background-image: url('./img1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  text-align: center ;
+  font-size: x-large;
+   
+}
+*{
+  margin: 0px;
+}
+h1{
+  padding-top: 80px;
+  
+}
